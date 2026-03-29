@@ -1,0 +1,85 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local Python environments
+.venv/
+venv/
+
+# Model/checkpoint artifacts (large)
+lapa_checkpoints/*
+!lapa_checkpoints/.gitkeep
+lwm_checkpoints/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.h5
+*.tflite
+*.msgpack
+params
+vqgan
+
+# Training / experiment outputs
+outputs/
+wandb/
+evaluation_results.txt
+results/
+logs/
+tmp/
+temp/
+
+# Large generated datasets / preprocessing outputs
+data/real_finetune.jsonl
+data/real_finetune.csv
+data/latent_action_pretraining_openx.jsonl
+data/**/*.jsonl
+data/**/*.csv
+data/**/*.parquet
+data/**/*.arrow
+data/**/*.npy
+data/**/*.npz
+data/**/*.pkl
+data/**/*.pickle
+data/**/*.tsv
+
+# Keep only code/config in data folders
+!data/**/*.py
+!data/**/*.sh
+!data/**/*.md
+!data/**/*.txt
+!data/**/*.json
+!data/**/*.yaml
+!data/**/*.yml
+
+# Notebook and OS/editor noise
+.ipynb_checkpoints/
+.DS_Store
+*.swp
+*.ipynb
+
+# Media assets (usually large, not source code)
+imgs/
+SimplerEnv/images/
+SimplerEnv/ManiSkill2_real2sim/data/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+
+# Archives / package artifacts
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+*.whl
